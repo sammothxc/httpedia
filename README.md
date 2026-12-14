@@ -7,7 +7,7 @@ A lightweight Wikipedia proxy for vintage computers and retro web browsers.
 [![Status](https://status.samwarr.dev/api/badge/12/status?=hsfsdfgdfgh)](https://status.samwarr.dev)
 [![License](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 [![Docker](https://github.com/sammothxc/httpedia/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/sammothxc/httpedia/actions/workflows/docker-publish.yml)
-[![CodeQL](https://github.com/sammothxc/httpedia/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/sammothxc/spiderfoot-ng/actions/workflows/codeql-analysis.yml])
+[![CodeQL](https://github.com/sammothxc/httpedia/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/sammothxc/httpedia/actions/workflows/codeql-analysis.yml)
 
 Modern Wikipedia is filled JavaScript, complex CSS, high-resolution images, and it makes use of lots of modern browser features that old machines can't handle.
 HTTPedia strips all that away and serves clean HTML 3.2 that works on browsers from the 1990s and earlier.
