@@ -24,6 +24,7 @@ RUN chown -R httpedia:httpedia /app
 
 USER httpedia
 
-EXPOSE 80
+# 70 is gopher
+EXPOSE 80 70
 
 CMD ["gunicorn", "--bind", "0.0.0.0:80", "--workers", "1", "--threads", "8", "httpedia:app"]
