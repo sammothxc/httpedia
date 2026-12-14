@@ -14,8 +14,8 @@ Modern Wikipedia is filled JavaScript, complex CSS, high-resolution images, and 
 HTTPedia strips all that away and serves clean HTML 3.2 that works on browsers from the 1990s and earlier.
 In addition to cutting down on complexity, HTTPedia is served over HTTP meaning there are no minimum HTTPS or TLS requirements.
 
-Check it out: [http://httpedia.com](http://httpedia.com)
-
+Check it out: [http://httpedia.com](http://httpedia.com)<br>
+Gopherspace: [gopher://gopher.httpedia.com](gopher://gopher.httpedia.com)
 
 ## Features
 
@@ -26,7 +26,7 @@ validated HTML 3.2 output</a> (no JavaScript or CSS)<br>
 - Light and dark modes<br>
 - Option to load one, all, or disable images entirely<br>
 - Works on Netscape, Mosaic, early IE, text browsers, even [ELKSWeb](https://github.com/l00nix/ELKSWeb) on an 8088!<br>
-- Also served over Gopher, for clients that predate the web ([gopher://gopher.httpedia.com](gopher://gopher.httpedia.com))
+- Also served over Gopher, for clients that predate the web
 
 
 ## Compatibility
