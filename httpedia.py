@@ -1188,9 +1188,11 @@ GOPHER_MAX_SELECTOR = 1024
 GOPHER_READ_TIMEOUT = 30
 GOPHER_MAX_CONNECTIONS = 64
 
-# per-IP token bucket: bursts of a page plus its images are fine, crawling isn't
-GOPHER_RATE_BURST = 10
-GOPHER_RATE_PER_SECOND = 2
+# per-IP token bucket. Behind a TCP tunnel (playit.gg) every client shows up as the
+# tunnel agent's IP, so in practice this is one limit for all of gopherspace: high
+# enough for real readers, low enough that one crawler can't hammer Wikipedia through us
+GOPHER_RATE_BURST = 50
+GOPHER_RATE_PER_SECOND = 10
 GOPHER_RATE_PRUNE_INTERVAL = 300
 
 GOPHER_ROBOTS_TXT = """\
