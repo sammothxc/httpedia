@@ -25,8 +25,8 @@ validated HTML 3.2 output</a> (no JavaScript or CSS)<br>
 - All images converted to GIFs for compatibility<br>
 - Light and dark modes<br>
 - Option to load one, all, or disable images entirely<br>
-- Works on Netscape, Mosaic, early IE, text browsers, even Microweb on an 8088!
-- [COMING SOON] Support for multiple languages
+- Works on Netscape, Mosaic, early IE, text browsers, even Microweb on an 8088!<br>
+- Also served over Gopher, for clients that predate the web ([gopher://gopher.httpedia.com](gopher://gopher.httpedia.com))
 
 
 ## Compatibility
@@ -53,12 +53,20 @@ Tested and working on:
 All processing happens server-side, so the client just receives simple, lightweight HTML.
 
 
+## Gopher
+
+HTTPedia also speaks Gopher (RFC 1436), so clients like Lagrange (my personal choice), LTurboGopher, Lynx, and old Netscape/Mosaic builds can browse
+Wikipedia from gopherspace. Search from the main menu; each article comes back as a menu with its text, links to
+every article it references, and its images as GIFs, plus a plain text version for saving.
+Text is folded down to plain ASCII, so vintage clients don't get UTF-8 garbage.
+
 ## Rate Limits
 
 To protect both the server and Wikipedia's API:
 
 - General requests: 2 per second per IP
 - Image requests: 5 per second per IP
+- Gopher requests: bursts of 50, then 10 per second per IP (behind a TCP tunnel, that's shared by every client)
 
 
 ## Contributing
