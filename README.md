@@ -36,7 +36,7 @@ Tested and working on:
 - [ELKSWeb](https://github.com/l00nix/ELKSWeb)
 - [Microweb](https://github.com/jhhoward/MicroWeb)
 - [Netscape Navigator 2.0+](https://oldweb.today/?browser=ns3-mac#http://httpedia.com/)
-- Mosaic
+- [Mosaic 2+](https://oldweb.today/?browser=nm3-mac#http://httpedia.com/)
 - [Internet Explorer 3.0+](https://oldweb.today/?browser=ie5#http://httpedia.com/)
 - Lynx and other text browsers
 - Basically anything that can render HTML
