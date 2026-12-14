@@ -25,7 +25,7 @@ validated HTML 3.2 output</a> (no JavaScript or CSS)<br>
 - All images converted to GIFs for compatibility<br>
 - Light and dark modes<br>
 - Option to load one, all, or disable images entirely<br>
-- Works on Netscape, Mosaic, early IE, text browsers, even Microweb on an 8088!<br>
+- Works on Netscape, Mosaic, early IE, text browsers, even [ELKSWeb](https://github.com/l00nix/ELKSWeb) on an 8088!
 - Also served over Gopher, for clients that predate the web ([gopher://gopher.httpedia.com](gopher://gopher.httpedia.com))
 
 
@@ -35,9 +35,9 @@ Tested and working on:
 
 - [ELKSWeb](https://github.com/l00nix/ELKSWeb)
 - [Microweb](https://github.com/jhhoward/MicroWeb)
-- Netscape Navigator 2.0+
-- Mosaic
-- Internet Explorer 3.0+
+- [Netscape Navigator 2.0+](https://oldweb.today/?browser=ns3-mac#http://httpedia.com/)
+- [Mosaic 2+](https://oldweb.today/?browser=nm3-mac#http://httpedia.com/)
+- [Internet Explorer 3.0+](https://oldweb.today/?browser=ie5#http://httpedia.com/)
 - Lynx and other text browsers
 - Basically anything that can render HTML
 
