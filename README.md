@@ -37,7 +37,7 @@ Tested and working on:
 - [Microweb](https://github.com/jhhoward/MicroWeb)
 - Netscape Navigator 2.0+
 - Mosaic
-- Internet Explorer 3.0+
+- [Internet Explorer 3.0+](https://oldweb.today/?browser=ie5#http://httpedia.com/)
 - Lynx and other text browsers
 - Basically anything that can render HTML
 
