@@ -32,7 +32,8 @@ SESSION_PRUNE_INTERVAL = 300
 
 
 
-WIKIPEDIA_BASE = 'https://en.wikipedia.org'
+WIKIPEDIA_HOST = 'en.wikipedia.org'
+WIKIPEDIA_BASE = f'https://{WIKIPEDIA_HOST}'
 
 
 # shown on the home page of both the web and gopher front ends
@@ -1141,10 +1142,16 @@ def process_paragraph(element, prefs):
 def normalize_wiki_href(href):
     # Wikipedia now emits absolute article URLs; normalize to a
     # relative /wiki/ path so internal links still resolve.
-    if href.startswith(WIKIPEDIA_BASE):
-        return href[len(WIKIPEDIA_BASE):]
-    if href.startswith('//en.wikipedia.org'):
-        return href[len('//en.wikipedia.org'):]
+    # compare the parsed host exactly, so en.wikipedia.org.evil.com doesn't pass
+    parsed = urlparse(href)
+    if parsed.netloc:
+        if parsed.netloc != WIKIPEDIA_HOST or parsed.scheme not in ('', 'http', 'https'):
+            return href
+        href = parsed.path
+        if parsed.query:
+            href += f'?{parsed.query}'
+        if parsed.fragment:
+            href += f'#{parsed.fragment}'
     return href
 
 
