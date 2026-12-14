@@ -35,7 +35,7 @@ Tested and working on:
 
 - [ELKSWeb](https://github.com/l00nix/ELKSWeb)
 - [Microweb](https://github.com/jhhoward/MicroWeb)
-- Netscape Navigator 2.0+
+- [Netscape Navigator 2.0+](https://oldweb.today/?browser=ns3-mac#http://httpedia.com/)
 - Mosaic
 - [Internet Explorer 3.0+](https://oldweb.today/?browser=ie5#http://httpedia.com/)
 - Lynx and other text browsers
