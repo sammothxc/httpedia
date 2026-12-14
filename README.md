@@ -55,7 +55,7 @@ All processing happens server-side, so the client just receives simple, lightwei
 
 ## Gopher
 
-HTTPedia also speaks Gopher (RFC 1436), so clients like Lagrange (my personal choice), LTurboGopher, Lynx, and old Netscape/Mosaic builds can browse
+HTTPedia also speaks Gopher (RFC 1436), so clients like Lagrange (my personal choice), TurboGopher, Lynx, and old Netscape/Mosaic builds can browse
 Wikipedia from gopherspace. Search from the main menu; each article comes back as a menu with its text, links to
 every article it references, and its images as GIFs, plus a plain text version for saving.
 Text is folded down to plain ASCII, so vintage clients don't get UTF-8 garbage.

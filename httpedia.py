@@ -48,6 +48,8 @@ POPULAR_ARTICLES = [
 # set GOPHER_HOST to turn on the gopher server (see the Gopher section below)
 GOPHER_HOST = os.environ.get('GOPHER_HOST', '')
 GOPHER_PORT = int(os.environ.get('GOPHER_PORT', '70'))
+# where gopher menus send people for the web version; its host usually isn't GOPHER_HOST
+WEB_URL = os.environ.get('WEB_URL', 'http://httpedia.com/')
 
 
 UNWANTED_SELECTORS = [
@@ -1320,7 +1322,7 @@ def gopher_home():
         menu.item('1', title_from_slug(slug), selector_for('/wiki/', slug))
     menu.info()
     menu.info('Content from Wikipedia under CC BY-SA 4.0.')
-    menu.url('HTTPedia on the web', f'http://{GOPHER_HOST}/')
+    menu.url('HTTPedia on the web', WEB_URL)
     menu.url('HTTPedia source code', 'https://github.com/sammothxc/httpedia')
     return menu.render()
 
@@ -1338,7 +1340,7 @@ def gopher_about():
         'article comes back as a menu: its text, the articles it links to, and '
         'its images as small GIFs. Every article also has a plain text version '
         'for clients that would rather save a file.',
-        'The same content is on the web at http://' + GOPHER_HOST + '/ as plain HTML 3.2, '
+        'The same content is on the web at ' + WEB_URL + ' as plain HTML 3.2, '
         'served without HTTPS.',
         'Source code and issues: https://github.com/sammothxc/httpedia',
         'Keep it running: https://ko-fi.com/sammothxc',
